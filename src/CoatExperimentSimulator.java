@@ -24,4 +24,16 @@ public class CoatExperimentSimulator {
         }
         return results;
     }
+
+    public double answerToQuestionOne(int[] results){
+        int zeroCount = 0;
+        for (int r : results){
+            if (r == 0){
+                zeroCount++;
+            }
+        }
+        return (double) zeroCount / results.length;
+    }
+
+
 }
