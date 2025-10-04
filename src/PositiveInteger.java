@@ -14,4 +14,16 @@ public class PositiveInteger {
         }
         return sum == num;
     }
+
+    public boolean isAbundant(){
+        int sum = 0;
+        for (int i = 1; i <= num / 2; i++){
+            if (num % 1 == 0){
+                sum += 1;
+            }
+        }
+        return sum > num;
+    }
+
+
 }
